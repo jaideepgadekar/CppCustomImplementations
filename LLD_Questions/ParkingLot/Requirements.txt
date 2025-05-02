@@ -1,0 +1,24 @@
+Multilevel Parking Lot
+Multiple Category of Parking Space
+Multiple Entry and Exit (adds Concurrency)
+Multiple Strategies for allocating the Vehicles
+Should not Allow more vehicles than allocated for each Category
+Charge should be hourly basis
+Display available number of parking for each category at entry Itself
+
+
+Input:
+Initial Input is layout of Parking Lot as matrix with a slot at a row and column. The slot type is mentioned.
+Ex: Parking with only 1 floor and 2 Vehicle Types
+parking = [[
+[4, 4, 2, 2],
+[2, 4, 2, 0],
+[0, 2, 2, 2],
+[4, 4, 4, 0]]]
+
+Expected Functions:
+park(vehicleType, Vehicle Number, parkingStrategy)
+removeVehicle(spotID)
+seachVehicle(string query) (query is VehicleNumber of TicketID for vehicle)
+getFreeSpotsCount(int floor, VehicleType)
+

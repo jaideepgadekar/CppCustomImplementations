@@ -1,0 +1,19 @@
+Requirements:
+    --Multiplayer Game
+    --Customizable Board in terms of snake and ladder placement and board size
+    --Customizable in terms of number of dices
+    --In game load it should:
+      Load Configures Board size
+      Load Configures snake and ladder
+      Load Configured Number of dices 
+      Load number of Players who will play the game and all players should be at starting position.
+
+
+Inputs:
+  Board Size = nxn (int n)
+  Snakes: vector<vector<int>> Snakes -> [[snakeHead_row, snakeHead_Col, snakeTail_row, snakeTail_col]];
+      [[3,2,1,4],[]]
+
+  Ladders: vector<vector<int>> Ladders -> [[ladderStart_row,ladderStart_col, ladderEnd_row,ladderEnd_col]];
+  No of Players: int p 
+

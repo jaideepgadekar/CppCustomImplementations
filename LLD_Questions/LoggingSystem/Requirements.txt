@@ -1,0 +1,4 @@
+Should be able to log in multiple places like console, LOG File, Database, etc
+should be able to log messages in Multiple Category like INFO, DEBUG, ERROR,etc
+category and place of logging must be configurable
+
